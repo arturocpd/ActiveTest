@@ -63,6 +63,7 @@
     <enableTNAppAutoInstall>false</enableTNAppAutoInstall>
     <enableTNAppAutoUpdate>false</enableTNAppAutoUpdate>
     <enableTableauAgenticTransforms>false</enableTableauAgenticTransforms>
+    <enableTableauCommandCenter>false</enableTableauCommandCenter>
     <enableTableauHyperOutputConnector>false</enableTableauHyperOutputConnector>
     <enableTableauSdmAiOptimization>false</enableTableauSdmAiOptimization>
     <enableTableauSeamlessAuth>false</enableTableauSeamlessAuth>
